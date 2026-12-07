@@ -108,10 +108,10 @@ class MAS_WCVS_Frontend {
 
 		switch ( $type ) {
 			case 'color':
-				$color_hex = (string) get_term_meta( $term->term_id, 'mas_wcvs_color', true );
-				$rgba      = $this->hex_to_rgba( $color_hex, 0.5 );
+				$color_hex = (string) sanitize_hex_color( get_term_meta( $term->term_id, 'mas_wcvs_color', true ) );
 				$style     = '';
 				if ( '' !== $color_hex ) {
+					$rgba  = $this->hex_to_rgba( $color_hex, 0.5 );
 					$style = sprintf( 'background-color:%s;color:%s;', esc_attr( $color_hex ), esc_attr( $rgba ) );
 				}
 				$color = sprintf( '<span style="%s">%s</span>', $style, esc_html( $name ) );
