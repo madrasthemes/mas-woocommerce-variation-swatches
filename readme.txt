@@ -4,7 +4,7 @@ Tags: woocommerce, product attribute, product color, product size, variation swa
 Requires at least: 6.4
 Tested up to: 6.9.4
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -26,7 +26,7 @@ The MAS Variation Swatches for WooCommerce plugin will replace dropdown fields o
 
 = Minimum Requirements =
 
-* PHP version 5.7 or greater (PHP 7.0 or greater is recommended)
+* PHP version 7.4 or greater
 
 = Automatic installation =
 
