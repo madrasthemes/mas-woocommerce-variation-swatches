@@ -200,8 +200,8 @@ class MAS_WCVS_Admin_Swatch_Taxonomies {
 
 		switch ( $column ) {
 			case 'color':
-				$color 	= get_term_meta( $id, 'mas_wcvs_color', true );
-				$columns .= ! empty( $color ) ? '<span style="background-color:' . esc_attr( $color ) . ';"></span>' : '';
+				$color    = (string) sanitize_hex_color( get_term_meta( $id, 'mas_wcvs_color', true ) );
+				$columns .= '' !== $color ? '<span style="background-color:' . esc_attr( $color ) . ';"></span>' : '';
 				break;
 
 			case 'image':

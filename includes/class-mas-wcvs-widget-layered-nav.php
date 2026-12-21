@@ -556,7 +556,7 @@ class MAS_WCVS_Widget_Layered_Nav extends WC_Widget {
 			$swatch_html = '';
 			switch ( $type ) {
 				case 'color':
-					$color_hex   = (string) get_term_meta( $term->term_id, 'mas_wcvs_color', true );
+					$color_hex   = (string) sanitize_hex_color( get_term_meta( $term->term_id, 'mas_wcvs_color', true ) );
 					$style       = '' !== $color_hex ? sprintf( 'background-color:%1$s;color:%1$s;', esc_attr( $color_hex ) ) : '';
 					$swatch_html = sprintf( '<span style="%1$s" title="%2$s">%2$s</span>', $style, esc_attr( $term->name ) );
 					break;
